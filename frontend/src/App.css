@@ -1,0 +1,11 @@
+/* Remove Vite defaults - let Tailwind handle layout */
+#root {
+  min-height: 100vh;
+}
+
+/* Apply gradient to body for consistent background */
+body {
+  background: linear-gradient(to bottom right, #eff6ff, #eef2ff, #faf5ff);
+  min-height: 100vh;
+  margin: 0;
+}
